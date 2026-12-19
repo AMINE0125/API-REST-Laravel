@@ -1,0 +1,144 @@
+
+body {
+    background-color: #FFFBEB;
+    font-family: Arial, sans-serif;
+    color: #44403C;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    padding-bottom: 40px;
+}
+
+h1 {
+    color: #78350F;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.card {
+    border: 1px solid #F3E8D0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(120, 53, 15, 0.07);
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: #78350F;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 16px 20px;
+    border: none;
+}
+
+.card-body {
+    background-color: #FFFFFF;
+    padding: 22px;
+}
+
+.form-label {
+    color: #78350F;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border: 1px solid #E7D5B8;
+    border-radius: 7px;
+    padding: 10px 12px;
+    background-color: #FFFEFA;
+}
+
+.form-control:focus {
+    border-color: #B45309;
+    box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.12);
+}
+
+.btn {
+    border-radius: 7px;
+    padding: 9px 17px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #B45309;
+    border-color: #B45309;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #92400E;
+    border-color: #92400E;
+}
+
+.btn-secondary {
+    background-color: #78716C;
+    border-color: #78716C;
+}
+
+.btn-warning {
+    background-color: #D6A75D;
+    border-color: #D6A75D;
+    color: #FFFFFF;
+}
+
+.btn-warning:hover {
+    background-color: #B8863B;
+    border-color: #B8863B;
+    color: #FFFFFF;
+}
+
+.btn-danger {
+    background-color: #B91C1C;
+    border-color: #B91C1C;
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #F5EBD8;
+    color: #78350F;
+    font-weight: 700;
+    padding: 14px 12px;
+    white-space: nowrap;
+    border-bottom: 2px solid #E7D5B8;
+}
+
+.table tbody td {
+    padding: 13px 12px;
+    color: #44403C;
+}
+
+.table tbody tr:hover {
+    background-color: #FFFBEB;
+}
+
+#message {
+    margin-bottom: 20px;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .btn {
+        padding: 7px 11px;
+    }
+}
